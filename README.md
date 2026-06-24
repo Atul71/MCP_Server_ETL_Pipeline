@@ -1,4 +1,4 @@
-# cis6930sp26-assignment1
+# MCP Server ETL Pipeline Project
 
 MCP-powered data pipeline for the City of Gainesville Crime Responses dataset. Uses Model Context Protocol (MCP) servers for extraction, transformation, and loading, with an LLM (via NavigatorAI) orchestrating the ETL workflow.
 
